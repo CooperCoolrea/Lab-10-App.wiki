@@ -9,10 +9,9 @@ Materials:
 One computer that can run Python, Streamlit, and Github 
 
  
-
 Test Results: 
 
-In Part 1 of our lab, we were responsible for generating a Python function that accessed the water quality database, "station.csv," filtered for unique site names, and displayed their location information without duplication. We then created a map that visualized the location of each station in the database.  
+1. In Part 1 of our lab, we were responsible for generating a Python function that accessed the water quality database, "station.csv," filtered for unique site names, and displayed their location information without duplication. We then created a map that visualized the location of each station in the database.  
 
 **Table 1: LLM AI Prompt for Part 1**  
 
@@ -24,7 +23,7 @@ In Part 1 of our lab, we were responsible for generating a Python function that 
 
 |**Model**|ChatGPT Plus (embedded with GPT-4o, GPT-4.5, o3, o4-mini, o4-mini-high)| 
 
- |**Prompt**|Hi ChatGPT! Please generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. Please also create a map that pinpoints the location of every station in the database. Thanks!|  
+|**Prompt**|Hi ChatGPT! Please generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. Please also create a map that pinpoints the location of every station in the database. Thanks!|  
 
 **Table 2: LLM AI Prompt for Part 1**  
 
@@ -44,11 +43,7 @@ First Cell: pip install folium Second Cell: import pandas as pd import folium de
 
 ~~~ 
 
-  
-
-A computer on a table
-
-AI-generated content may be incorrect._ The above code was developed based on the prompts provided to ChatGPT for Part 1._ 
+_The above code was developed based on the prompts provided to ChatGPT for Part 1._
 
  
 
@@ -86,9 +81,7 @@ import pandas as pd import matplotlib.pyplot as plt def plot_water_quality_chara
 
 ~~~   
 
-A computer with a screen on
-
-AI-generated content may be incorrect._ The above code was developed based on the prompts provided to ChatGPT for Part 2._ 
+_The above code was developed based on the prompts provided to ChatGPT for Part 2._ 
 
  
 
@@ -114,9 +107,7 @@ In Part 3 of our lab, we needed to develop a Streamlit web application that allo
 
 ~~~  
 
-A computer screen with text on it
-
-AI-generated content may be incorrect._ The above code was developed based on the prompts provided to ChatGPT for Part 3._ 
+_The above code was developed based on the prompts provided to ChatGPT for Part 3._ 
 
  
 
