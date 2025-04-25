@@ -6,6 +6,37 @@ Materials:
 
 One computer that can run Python, Streamlit, and Github 
 
+Procedure:
+
+1. Using pandas Pythin library to access a .csv file downloaded from USGS.
+
+- Download and understand the file "station.csv". Open the file using Microsoft Excel, examine its contents, and take notes of headers and info.
+
+- Use ChatGPT Plus to ask for a Python function that can accesses the database, filter the name of water quality measurement sites, and display the location of information for all sites without repetition.
+
+- Use ChatGPT Plus to then create a map that pinpoints the location of every station in the database. When asking ChatGPT to do these things, make sure to do it in a simplistic fashion while also being courteous. 
+
+2. Accessing different databases containing info on the results of the water quality tests.
+
+- Download and understand the file "narrowresult.csv". Open the file using Microsoft Excel, examine its contents, and take notes of headers and info.
+
+- Use ChatGPT Plus to ask for a Python function that can accesses the database, filter for a desired water quality characteristic, and plots the results. Make sure the function shows each site as a different line with a different color, where the Y-axis represents measured values and the X-axis represents time. 
+
+- Use ChatGPT to modify the code so that two characteristics of data can be retrieved at the same time. Remember the recommendation regarding AI use in Part 1.
+
+3. Developing a Streamlit app where the user can upload and use the databases from parts 1 and 2.
+
+- Open GitHub, go to streamlit.io in another tab, click the Free link in the top right corner of the site, sign in using GitHub, authorize Streamlit, verify your email, authorize Streamlit again, and finish with setting up your account.
+
+- Go back to GitHub, create a new public repository, create a new file named "streamlit_app.py, commit the changes. In Streamlit, click "Create App" in the top right corner, select "Deploy a public app from Github", type the name of the repository created for your app in the repository field, choose the main branch, select the file just created as the "Main file path", change the URL to something easy to remember using the App Url field, click "Deploy" and make sure the URL has the correct name.
+
+- Click the edit button and wait for the GitHub Codespaces environment to be created. Use ChatGPT Plus to generate an app for Streamlit using the databases from the previous two parts. The Streamlit app must be able to search for a contaminant in the databases. Once a
+contaminant has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the contaminant within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown.
+
+- Debug the code using ChatGPT for help, make sure you install the correct libraries. 
+
+- Once the app is created and tested, add a file named "requirements.txt" to the repository. Type each library in a separate line, save, and commit the file.
+
 Test Results: 
 
 1. In Part 1 of our lab, we were responsible for generating a Python function that accessed the water quality database, "station.csv," filtered for unique site names, and displayed their location information without duplication. We then created a map that visualized the location of each station in the database.  
