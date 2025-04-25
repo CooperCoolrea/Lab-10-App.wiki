@@ -83,7 +83,7 @@ import pandas as pd import matplotlib.pyplot as plt def plot_water_quality_chara
 
 _The above code was developed based on the prompts provided to ChatGPT for Part 2._ 
 
- 
+![Map Output 2](https://github.com/CooperCoolrea/Lab-10-App/blob/61cfa801e2a4943b277896c4b4ef1dc1a6776c0d/LAB%2010%202.jpg?raw=true)
 
 _The above image shows the plots that our Python code developed after a few conversations with ChatGPT._ 
 
