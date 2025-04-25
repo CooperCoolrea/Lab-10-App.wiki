@@ -2,13 +2,10 @@ Introduction:
 
 The goal of this lab was to develop software that efficiently searches and analyzes water quality data using Python. In Part 1, we mapped unique monitoring station locations from the “station.csv” database. Part 2 involved plotting time-series data for selected water quality characteristics from “narrowresult.csv.” Finally, Part 3 combined these elements into a Streamlit app that allows users to upload data, filter by contaminant, date, and value range, and view both a map and trend plots. The use of AI throughout the lab significantly accelerated the development process, reduced errors, and provided us with valuable insights for coding best practices. This lab emphasized not only the practical use of Python for data analysis but also highlighted the potential of AI to enhance productivity and creativity in software development. 
 
- 
-
 Materials:  
 
 One computer that can run Python, Streamlit, and Github 
 
- 
 Test Results: 
 
 1. In Part 1 of our lab, we were responsible for generating a Python function that accessed the water quality database, "station.csv," filtered for unique site names, and displayed their location information without duplication. We then created a map that visualized the location of each station in the database.  
@@ -109,11 +106,10 @@ In Part 3 of our lab, we needed to develop a Streamlit web application that allo
 
 _The above code was developed based on the prompts provided to ChatGPT for Part 3._ 
 
- 
+ ![Map Output 3](https://github.com/CooperCoolrea/Lab-10-App/blob/61cfa801e2a4943b277896c4b4ef1dc1a6776c0d/LAB%2010%203.jpg?raw=true)
 
 _The above image shows the coding within GitHub and the screen of our Streamlit application._ 
 
- 
 
 Discussion: 
 
