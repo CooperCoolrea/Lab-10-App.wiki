@@ -45,9 +45,9 @@ First Cell: pip install folium Second Cell: import pandas as pd import folium de
 
 _The above code was developed based on the prompts provided to ChatGPT for Part 1._
 
-[LAB 10 1.jpg](https://github.com/CooperCoolrea/Lab-10-App/blob/61cfa801e2a4943b277896c4b4ef1dc1a6776c0d/LAB%2010%201.jpg)
+![Map Output](https://github.com/CooperCoolrea/Lab-10-App/blob/61cfa801e2a4943b277896c4b4ef1dc1a6776c0d/LAB%2010%201.jpg?raw=true)
 
-_ The above image illustrated the map that our Python code produced._ 
+_The above image illustrated the map that our Python code produced._ 
 
 In Part 2 of our lab, we were tasked with generating a Python function that accessed the database, "narrowresult.csv," filtered for a specific water quality characteristic, and plotted the data over time. Each monitoring site was to be represented as a separate line with a distinct color. We then had to modify the code to allow for the selection and visualization of two characteristics simultaneously.  
 
@@ -85,7 +85,7 @@ _The above code was developed based on the prompts provided to ChatGPT for Part 
 
  
 
-_ The above image shows the plots that our Python code developed after a few conversations with ChatGPT._ 
+_The above image shows the plots that our Python code developed after a few conversations with ChatGPT._ 
 
 In Part 3 of our lab, we needed to develop a Streamlit web application that allowed users to upload the two water quality databases from Parts 1 and 2, search for a specific contaminant, and filter the data by value ranges and timeframes. The app also needed to update a map to display only the stations where the contaminant was detected within the selected criteria and also generated a trend plot over time for the contaminant at those locations. We set up the Streamlit environment via GitHub, deployed the app on Streamlit Community Cloud, and included a requirements.txt file to manage necessary Python libraries.  
 
@@ -111,7 +111,7 @@ _The above code was developed based on the prompts provided to ChatGPT for Part 
 
  
 
-_ The above image shows the coding within GitHub and the screen of our Streamlit application._ 
+_The above image shows the coding within GitHub and the screen of our Streamlit application._ 
 
  
 
