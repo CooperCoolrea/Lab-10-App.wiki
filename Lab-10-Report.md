@@ -45,7 +45,7 @@ First Cell: pip install folium Second Cell: import pandas as pd import folium de
 
 _The above code was developed based on the prompts provided to ChatGPT for Part 1._
 
-LAB 10 1.jpg
+[LAB 10 1.jpg](https://github.com/CooperCoolrea/Lab-10-App/blob/61cfa801e2a4943b277896c4b4ef1dc1a6776c0d/LAB%2010%201.jpg)
 
 _ The above image illustrated the map that our Python code produced._ 
 
